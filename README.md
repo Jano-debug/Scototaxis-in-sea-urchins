@@ -18,4 +18,8 @@ Version 2024.09.1+394
 Packages:
 - tidyverse
 - circular
-- ggplot2
+- EMT
+- grid
+- ggrepel
+- readxl
+
