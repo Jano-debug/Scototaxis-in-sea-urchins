@@ -3,7 +3,7 @@ This repository contains the data and R scripts used for the analyses presented 
 
 
 data/
-Raw and processed datasets.
+Raw data and data based on video recordings.
 
 code/
 R scripts for statistical analyses and figures.
